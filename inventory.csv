@@ -1,0 +1,8 @@
+12re4,Arduino UNO,Arduino,Placa,20,2024-01-20
+C001,Resistencia 10kΩ 1/4W,Vishay,Resistencias,150,2025-10-01
+R003,Resistencia 1MΩ,Panasonic,Resistencias,35,2025-08-25
+S001,Sensor Ultrasonido HC-SR04,Keyestudio,Sensores,12,2025-10-10
+S002,Sensor de Temperatura DHT11,Adafruit,Sensores,3,2025-09-01
+S003,Sensor de Luz LDR,Generic,Sensores,42,2025-09-22
+M001,Microcontrolador Arduino Uno,Arduino,Microcontroladores,20,2025-09-05
+M002,Microcontrolador ESP32,Espressif,Microcontroladores,8,2025-10-12
